@@ -1,8 +1,8 @@
-import React from 'react'
+import Hero from '../components/sections/home/Hero'
 
 const Home = () => {
   return (
-    <div>Home</div>
+    <Hero />
   )
 }
 
