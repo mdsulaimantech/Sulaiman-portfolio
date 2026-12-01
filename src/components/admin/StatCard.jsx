@@ -1,9 +1,11 @@
-import React from 'react'
-
-const StatCard = () => {
+const StatCard = ({ title, value }) => {
   return (
-    <div>StatCard</div>
-  )
-}
+    <div className="surface-bg border theme-border rounded-xl p-6">
+      <p className="muted-text text-sm">{title}</p>
 
-export default StatCard
+      <p className="mt-2 text-3xl font-bold main-text">{value ?? "—"}</p>
+    </div>
+  );
+};
+
+export default StatCard;

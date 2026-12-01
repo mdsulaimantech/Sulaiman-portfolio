@@ -1,4 +1,6 @@
+
 import useTheme from '../../hooks/useTheme'
+import { CgDarkMode } from "react-icons/cg";
 
 const ThemeToggle = () => {
   const { theme, toggleTheme } = useTheme()
@@ -10,9 +12,9 @@ const ThemeToggle = () => {
       onClick={toggleTheme}
       aria-label={`Switch to ${isDark ? 'light' : 'dark'} mode`}
       title={`Switch to ${isDark ? 'light' : 'dark'} mode`}
-      className="px-3 py-2 rounded-md border border-[var(--portfolio-primary)] bg-white text-[#111827]"
+      className="px-3 py-2 rounded-md border border-(--portfolio-primary)  bg-white text-[#111827]"
     >
-      {isDark ? 'Light' : 'Dark'}
+      <CgDarkMode size={15} className='' />
     </button>
   )
 }
